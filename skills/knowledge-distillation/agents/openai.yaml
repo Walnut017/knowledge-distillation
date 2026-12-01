@@ -1,5 +1,5 @@
 interface:
   display_name: "知识蒸馏与入库"
-  short_description: "从指定原件提炼可验证知识，写入指定的知识库"
+  short_description: "将材料蒸馏为知识卡与方法卡并适配目标知识库"
 policy:
   allow_implicit_invocation: false
