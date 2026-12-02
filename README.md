@@ -32,9 +32,18 @@ npx skills@latest add Walnut017/knowledge-distillation --skill knowledge-distill
 
 安装器参数与其他客户端见 [skills CLI 安装文档](https://github.com/vercel-labs/skills#install-a-skill)及[支持的客户端](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)。
 
-## v2.1
+## v3.0
 
-工程材料保留定量参数、对比口径和切换判据，关键结论就地标证。来源页归入 `cold-source`，专题用 L1 路由表引导常规读取。卡片通过独立会话的两题盲测后才晋升为 `verified`。
+- **焚书自洽**。原件留在原处。卡片独立提供判断所需的参数、机制、例子和边界，出处用于溯源。
+- **按信息密度弹性萃取精华**。以对认知或决策的增益决定保留范围。高密度材料用分层索引承载，剔除重复铺垫与常识，禁止全文搬运或固定压缩比例。
+
+分别选择任务模式、学科透镜、目标适配与读端规则。主透镜决定卡片结构与篇幅，跨界材料最多加一个副透镜补 1–2 个维度。卡片通过主透镜对应的独立会话两题盲测后方可晋升 `verified`。
+
+- [工程技术与标准](skills/knowledge-distillation/references/lenses/engineering.md)
+- [物理与数理科学](skills/knowledge-distillation/references/lenses/physics-math.md)
+- [实证科研](skills/knowledge-distillation/references/lenses/empirical-research.md)
+- [人文与社会科学](skills/knowledge-distillation/references/lenses/humanities-social.md)
+- [政策法规与商业战略](skills/knowledge-distillation/references/lenses/policy-strategy.md)
 
 ## 为读取而写入（Anti-Context-Rot）
 
@@ -62,6 +71,12 @@ skills/knowledge-distillation/
     target-adapter-protocol.md
     multi-source-synthesis.md
     verification-and-lint.md
+    lenses/
+      engineering.md
+      physics-math.md
+      empirical-research.md
+      humanities-social.md
+      policy-strategy.md
   templates/
     source-brief.md
     knowledge-card.md
