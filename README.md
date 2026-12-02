@@ -2,6 +2,36 @@
 
 一个按需调用的总控 Skill，将来源蒸馏成可溯源、独立可读的知识卡、可执行方法卡及专题。方法卡保存在知识库，原件留在原处。面向新材料持续归并、查重和保留分歧。
 
+## 安装与下载
+
+[**⬇ 一键下载 ZIP**](https://github.com/Walnut017/knowledge-distillation/archive/refs/heads/main.zip)
+
+### 用 npx 安装
+
+需要 Node.js 22.20 或更新版本。在目标项目目录运行对应命令。默认安装到当前项目，加 `-g` 可安装为用户级技能。
+
+| 客户端 | 命令 |
+|---|---|
+| Codex | `npx skills@latest add Walnut017/knowledge-distillation --skill knowledge-distillation -a codex --copy` |
+| Antigravity | `npx skills@latest add Walnut017/knowledge-distillation --skill knowledge-distillation -a antigravity --copy` |
+| Antigravity CLI | `npx skills@latest add Walnut017/knowledge-distillation --skill knowledge-distillation -a antigravity-cli --copy` |
+| Claude Code | `npx skills@latest add Walnut017/knowledge-distillation --skill knowledge-distillation -a claude-code --copy` |
+| Cursor | `npx skills@latest add Walnut017/knowledge-distillation --skill knowledge-distillation -a cursor --copy` |
+
+若同一个项目使用 Codex、Antigravity 和 Claude Code，可一起安装。
+
+```sh
+npx skills@latest add Walnut017/knowledge-distillation --skill knowledge-distillation -a codex antigravity claude-code --copy
+```
+
+### 从 ZIP 手动安装
+
+解压后复制完整的 `skills/knowledge-distillation/` 目录。项目级安装位置为 Codex 和 Antigravity 的 `.agents/skills/`、Claude Code 的 `.claude/skills/`，或 Cursor 的 `.cursor/skills/`。保留随附的 `references/`、`templates/` 和 `agents/`。
+
+安装后打开或刷新目标项目。Codex 用 `$knowledge-distillation` 显式调用。其他客户端可在对话中指定 `knowledge-distillation`。使用时提供材料、目标知识库和所需模式。`agents/openai.yaml` 中的显式调用配置由 Codex 读取。
+
+安装器参数与其他客户端见 [skills CLI 安装文档](https://github.com/vercel-labs/skills#install-a-skill)及[支持的客户端](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)。
+
 ## 为读取而写入（Anti-Context-Rot）
 
 用常识减法门禁控制建卡。检索按 L0 根路由、L1 专题导航、L2 精选卡片、L3 冷存来源逐层展开。默认使用 active 和 verified 卡片，保留可追溯的替代关系，并通过记忆整合体检提议归并、归档和索引拆分。
@@ -34,7 +64,5 @@ skills/knowledge-distillation/
     skill-method-card.md
     syntopical-topic.md
 ```
-
-将 `skills/knowledge-distillation/` 复制到所用智能体支持的技能目录，重启或刷新其会话后按该客户端方式显式调用。Codex 可用 `$knowledge-distillation`。Antigravity、Claude Code、Cursor 的技能发现路径与调用方式取决于其版本及项目设置，按各自客户端设置将完整目录接入，再指定该技能及目标库。Codex 的 `agents/openai.yaml` 设置 `allow_implicit_invocation: false`，如需自动调用可自行改为 true。其他客户端是否遵守此设置取决于客户端。
 
 参考 AgriciDaniel/claude-obsidian 的 wiki-ingest 对来源、归并与证据的组织思路。
