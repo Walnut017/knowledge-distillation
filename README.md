@@ -26,7 +26,7 @@ npx skills@latest add Walnut017/knowledge-distillation --skill knowledge-distill
 
 ### 从 ZIP 手动安装
 
-解压后复制完整的 `skills/knowledge-distillation/` 目录。项目级安装位置为 Codex 和 Antigravity 的 `.agents/skills/`、Claude Code 的 `.claude/skills/`，或 Cursor 的 `.cursor/skills/`。保留随附的 `references/`、`templates/` 和 `agents/`。
+解压后复制完整的 `skills/knowledge-distillation/` 目录。项目级安装位置为 Codex、Antigravity、Antigravity CLI 和 Cursor 的 `.agents/skills/`，或 Claude Code 的 `.claude/skills/`。保留随附的 `references/`、`templates/` 和 `agents/`。
 
 安装后打开或刷新目标项目。Codex 用 `$knowledge-distillation` 显式调用。其他客户端可在对话中指定 `knowledge-distillation`。使用时提供材料、目标知识库和所需模式。`agents/openai.yaml` 中的显式调用配置由 Codex 读取。
 
