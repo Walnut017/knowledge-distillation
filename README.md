@@ -32,6 +32,10 @@ npx skills@latest add Walnut017/knowledge-distillation --skill knowledge-distill
 
 安装器参数与其他客户端见 [skills CLI 安装文档](https://github.com/vercel-labs/skills#install-a-skill)及[支持的客户端](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)。
 
+## v2.1
+
+工程材料保留定量参数、对比口径和切换判据，关键结论就地标证。来源页归入 `cold-source`，专题用 L1 路由表引导常规读取。卡片通过独立会话的两题盲测后才晋升为 `verified`。
+
 ## 为读取而写入（Anti-Context-Rot）
 
 用常识减法门禁控制建卡。检索按 L0 根路由、L1 专题导航、L2 精选卡片、L3 冷存来源逐层展开。默认使用 active 和 verified 卡片，保留可追溯的替代关系，并通过记忆整合体检提议归并、归档和索引拆分。

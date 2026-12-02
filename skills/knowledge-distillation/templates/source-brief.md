@@ -5,7 +5,7 @@
 版本: ""
 读取范围: ""
 缺口: ""
-状态: draft # draft | active | verified | superseded | archived
+状态: cold-source # 常规任务默认跳过，仅溯源核验时打开
 替代为: "" # 仅 superseded 时填写指向新权威卡的链接
 一句话摘要: "" # 最多 40 字
 触发问题: []
